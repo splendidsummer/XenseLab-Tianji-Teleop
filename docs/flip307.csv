@@ -1,0 +1,308 @@
+episode,total_steps,p1_steps,adaptive_steps,reserve_steps,p1_stage,adaptive_stage,reserve_stage,adaptive_path,buffered_path,reserve_path,smooth_path,paths_passed_by,reserve_ik_steps_over_20ms,start_exclusion,reserve_tracking_exclusion
+ep000,1608,144,989,989,sequential IK,tracking,tracking,,,,,,4,,unresolved
+ep001,1441,160,863,864,sequential IK,tracking,tracking,,,,,,1,,reach + left inward
+ep002,1267,0,576,576,initial IK,tracking,tracking,,,,,,0,,unresolved
+ep003,1410,114,156,156,sequential IK,tracking,tracking,,,,,,3,,unresolved
+ep004,2417,0,0,0,initial IK,start,start,,,,,,,,
+ep005,2215,0,89,89,initial IK,tracking,tracking,,,,,,1,,unresolved
+ep006,2833,0,0,0,initial IK,start,start,,,,,,,,
+ep007,2101,2101,2101,2101,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,3,,
+ep008,1875,0,1382,1382,initial IK,tracking,tracking,,,,,,0,,unresolved
+ep009,2044,0,0,0,initial IK,start,start,,,,,,,,
+ep010,1760,0,104,104,initial IK,tracking,tracking,,,,,,0,,unresolved
+ep011,2118,0,48,48,initial IK,tracking,tracking,,,,,,0,,unresolved
+ep012,1951,0,0,0,initial IK,start,start,,,,,,,,
+ep013,1400,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep014,2086,1404,1413,1409,sequential IK,tracking,tracking,,,,,,5,,unresolved
+ep015,1845,0,167,167,initial IK,tracking,tracking,,,,,,0,,unresolved
+ep016,2159,0,0,0,initial IK,start,start,,,,,,,,
+ep017,2225,0,0,0,initial IK,start,start,,,,,,,,
+ep018,2116,1370,1384,1394,sequential IK,tracking,tracking,,,,,,9,,unresolved
+ep019,1879,1447,1467,1468,sequential IK,tracking,tracking,,,,,,8,,unresolved
+ep020,1279,896,1279,1279,sequential IK,PASS,PASS,STOP,IK_STOP,STOP,STOP,,8,,
+ep021,1235,649,688,688,sequential IK,tracking,tracking,,,,,,0,,unresolved
+ep022,2282,0,1730,1731,initial IK,tracking,tracking,,,,,,3,,unresolved
+ep023,2468,0,0,0,initial IK,start,start,,,,,,,,
+ep024,2352,2352,2352,2352,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,1,,
+ep025,1247,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep026,1498,0,0,0,initial IK,start,start,,,,,,,right,
+ep027,2184,1776,1790,1791,sequential IK,tracking,tracking,,,,,,7,,unresolved
+ep028,2329,2329,2329,2329,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,1,,
+ep029,1993,1533,1535,1530,sequential IK,tracking,tracking,,,,,,1,,left inward
+ep030,2212,2212,2212,2212,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,4,,
+ep031,2131,1648,1650,1650,sequential IK,tracking,tracking,,,,,,3,,unresolved
+ep032,2339,2339,2339,2339,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,1,,
+ep033,2341,0,1777,1777,initial IK,tracking,tracking,,,,,,3,,left inward
+ep034,1802,1802,1802,1802,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,3,,
+ep035,2363,0,1833,1833,initial IK,tracking,tracking,,,,,,1,,left inward
+ep036,2160,0,2160,2160,initial IK,PASS,PASS,PASS,,PASS,,adaptive|reserve,3,,
+ep037,2235,0,1716,1718,initial IK,tracking,tracking,,,,,,0,,reach + left inward
+ep038,1409,1409,1409,1409,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,3,,
+ep039,1524,1003,1008,1007,sequential IK,tracking,tracking,,,,,,1,,unresolved
+ep040,1638,0,0,0,initial IK,start,start,,,,,,,,
+ep041,1579,0,997,997,initial IK,tracking,tracking,,,,,,1,,reach + left inward
+ep042,1570,0,1028,1028,initial IK,tracking,tracking,,,,,,0,,reach
+ep043,2203,0,1568,1568,initial IK,tracking,tracking,,,,,,2,,unresolved
+ep044,2378,1803,1812,1812,sequential IK,tracking,tracking,,,,,,0,,unresolved
+ep045,2376,1725,1737,1739,sequential IK,tracking,tracking,,,,,,1,,unresolved
+ep046,2129,1618,2129,2129,sequential IK,PASS,PASS,STOP,PASS,PASS,,buffered|reserve,2,,
+ep047,2244,2244,2244,2244,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,6,,
+ep048,2582,2094,2107,2107,sequential IK,tracking,tracking,,,,,,9,,unresolved
+ep049,2109,1616,1621,1622,sequential IK,tracking,tracking,,,,,,1,,reach + left inward
+ep050,2250,2250,2250,2250,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,8,,
+ep051,2113,1633,1638,1638,sequential IK,tracking,tracking,,,,,,7,,unresolved
+ep052,2185,2185,2185,2185,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,11,,
+ep053,2136,1591,1594,1593,sequential IK,tracking,tracking,,,,,,16,,reach + left inward
+ep054,2250,2250,2250,2250,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,1,,
+ep055,2468,0,1854,1854,initial IK,tracking,tracking,,,,,,18,,reach
+ep056,1330,1330,1330,1330,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,38,,
+ep057,1706,1064,1069,1067,sequential IK,tracking,tracking,,,,,,19,,reach
+ep058,1534,0,1534,1534,Home alignment,PASS,PASS,PASS,,PASS,,adaptive|reserve,21,,
+ep059,1705,1104,1110,1109,sequential IK,tracking,tracking,,,,,,5,,reach
+ep060,1578,0,1578,1578,initial IK,PASS,PASS,PASS,,PASS,,adaptive|reserve,7,,
+ep061,1613,0,1106,1106,initial IK,tracking,tracking,,,,,,0,,unresolved
+ep062,2248,2248,2248,2248,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,13,,
+ep063,2214,0,1772,1773,initial IK,tracking,tracking,,,,,,35,,unresolved
+ep064,2356,0,2356,2356,initial IK,PASS,PASS,STOP,PASS,PASS,,buffered|reserve,1,,
+ep065,2441,1927,1943,1943,sequential IK,tracking,tracking,,,,,,3,,unresolved
+ep066,1441,0,1441,1441,initial IK,PASS,PASS,PASS,,PASS,,adaptive|reserve,9,,
+ep067,1608,1071,1073,1072,sequential IK,tracking,tracking,,,,,,1,,unresolved
+ep068,1574,1574,1574,1574,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,4,,
+ep069,1670,1071,1073,1073,sequential IK,tracking,tracking,,,,,,0,,unresolved
+ep070,2290,0,1828,1828,Home alignment,tracking,tracking,,,,,,9,,unresolved
+ep071,2235,1785,1787,1786,sequential IK,tracking,tracking,,,,,,2,,unresolved
+ep072,2176,0,2176,2176,Home alignment,PASS,PASS,PASS,,PASS,,adaptive|reserve,9,,
+ep073,2245,1824,1827,1828,sequential IK,tracking,tracking,,,,,,2,,unresolved
+ep074,2261,2261,2261,2261,PASS,PASS,PASS,STOP,STOP,STOP,PASS,smooth,6,,
+ep075,2438,1859,1861,1860,sequential IK,tracking,tracking,,,,,,15,,reach
+ep076,1942,1942,1942,1942,PASS,PASS,PASS,STOP,PASS,PASS,,buffered|reserve,34,,
+ep077,1672,0,0,0,initial IK,start,start,,,,,,,,
+ep078,1907,0,0,0,initial IK,start,start,,,,,,,,
+ep079,1918,1470,1483,1484,sequential IK,tracking,tracking,,,,,,2,,unresolved
+ep080,1315,768,805,776,sequential IK,tracking,tracking,,,,,,15,,unresolved
+ep081,1283,890,1283,1283,sequential IK,PASS,PASS,PASS,,STOP,,adaptive,10,,
+ep082,1289,1289,1289,1289,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,5,,
+ep083,2338,0,281,281,initial IK,tracking,tracking,,,,,,1,,unresolved
+ep084,1995,0,128,128,initial IK,tracking,tracking,,,,,,0,,unresolved
+ep085,2021,0,1555,1555,initial IK,tracking,tracking,,,,,,14,,unresolved
+ep086,2223,0,0,0,initial IK,start,start,,,,,,,,
+ep087,1809,0,123,123,initial IK,tracking,tracking,,,,,,4,,unresolved
+ep088,1982,0,1560,1561,initial IK,tracking,tracking,,,,,,38,,unresolved
+ep089,2067,1673,2067,2067,sequential IK,PASS,PASS,PASS,,PASS,,adaptive|reserve,53,,
+ep090,2204,0,0,0,initial IK,start,start,,,,,,,,
+ep091,1368,0,0,0,initial IK,start,start,,,,,,,,
+ep092,1347,0,0,0,initial IK,start,start,,,,,,,both,
+ep093,1415,0,0,0,initial IK,start,start,,,,,,,,
+ep094,2136,1665,1681,1674,sequential IK,tracking,tracking,,,,,,45,,unresolved
+ep095,2166,0,0,0,initial IK,start,start,,,,,,,,
+ep096,1475,0,0,0,initial IK,start,start,,,,,,,,
+ep097,1956,0,0,0,initial IK,start,start,,,,,,,,
+ep098,2168,0,316,316,initial IK,tracking,tracking,,,,,,0,,unresolved
+ep099,1336,0,804,805,Home alignment,tracking,tracking,,,,,,21,,unresolved
+ep100,1259,0,1259,1259,initial IK,PASS,PASS,PASS,,PASS,,adaptive|reserve,7,,
+ep101,1199,1199,1199,1199,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,20,,
+ep102,2143,587,606,606,sequential IK,tracking,tracking,,,,,,11,,unresolved
+ep103,2049,337,343,343,sequential IK,tracking,tracking,,,,,,15,,unresolved
+ep104,2200,0,608,666,initial IK,tracking,tracking,,,,,,18,,unresolved
+ep105,2004,0,325,1010,initial IK,tracking,tracking,,,,,,19,,unresolved
+ep106,2117,0,765,761,initial IK,tracking,tracking,,,,,,3,,unresolved
+ep107,1898,0,0,0,initial IK,start,start,,,,,,,,
+ep108,2180,0,935,936,initial IK,tracking,tracking,,,,,,11,,unresolved
+ep109,2211,0,0,0,initial IK,start,start,,,,,,,,
+ep110,2102,130,1067,1067,sequential IK,tracking,tracking,,,,,,19,,unresolved
+ep111,1795,1317,1326,1322,sequential IK,tracking,tracking,,,,,,17,,unresolved
+ep112,1761,0,766,1761,initial IK,tracking,PASS,,,PASS,PASS,reserve|smooth,13,,
+ep113,1223,0,0,0,initial IK,start,start,,,,,,,,
+ep114,1364,0,825,824,initial IK,tracking,tracking,,,,,,23,,unresolved
+ep115,1967,675,686,664,sequential IK,tracking,tracking,,,,,,22,,unresolved
+ep116,1940,0,1457,1443,initial IK,tracking,tracking,,,,,,20,,unresolved
+ep117,1909,0,1469,1465,initial IK,tracking,tracking,,,,,,14,,unresolved
+ep118,1833,0,262,265,initial IK,tracking,tracking,,,,,,8,,unresolved
+ep119,1751,0,122,122,initial IK,tracking,tracking,,,,,,4,,unresolved
+ep120,1785,1427,1437,1438,sequential IK,tracking,tracking,,,,,,11,,unresolved
+ep121,1128,0,712,709,initial IK,tracking,tracking,,,,,,7,,unresolved
+ep122,1179,1179,1179,1179,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,2,,
+ep123,1144,0,766,767,initial IK,tracking,tracking,,,,,,13,,unresolved
+ep124,1314,865,882,881,sequential IK,tracking,tracking,,,,,,15,,unresolved
+ep125,1797,1648,1669,1666,sequential IK,tracking,tracking,,,,,,20,,unresolved
+ep126,1794,0,1228,1229,initial IK,tracking,tracking,,,,,,10,,unresolved
+ep127,1764,1329,1345,1327,sequential IK,tracking,tracking,,,,,,33,,unresolved
+ep128,1898,0,0,0,initial IK,start,start,,,,,,,,
+ep129,1804,222,228,229,sequential IK,tracking,tracking,,,,,,0,,unresolved
+ep130,2027,352,1437,1436,sequential IK,tracking,tracking,,,,,,27,,unresolved
+ep131,1923,284,303,303,sequential IK,tracking,tracking,,,,,,0,,unresolved
+ep132,1996,0,0,0,initial IK,start,start,,,,,,,,
+ep133,1406,0,918,918,Home alignment,tracking,tracking,,,,,,1,,reach
+ep134,1465,0,968,969,Home alignment,tracking,tracking,,,,,,24,,reach
+ep135,1537,0,1015,1015,Home alignment,tracking,tracking,,,,,,5,,reach
+ep136,1772,1117,1154,1154,sequential IK,tracking,tracking,,,,,,16,,reach
+ep137,1560,0,999,1001,Home alignment,tracking,tracking,,,,,,2,,left inward
+ep138,1672,0,1076,1075,Home alignment,tracking,tracking,,,,,,26,,reach
+ep139,2278,0,2278,2278,initial IK,PASS,PASS,PASS,,PASS,,adaptive|reserve,66,,
+ep140,2346,1728,1730,1728,sequential IK,tracking,tracking,,,,,,13,,reach + left inward
+ep141,2571,0,1937,1937,Home alignment,tracking,tracking,,,,,,13,,reach
+ep142,2273,0,1732,1732,Home alignment,tracking,tracking,,,,,,23,,reach + left inward
+ep143,2355,0,0,0,Home alignment,start,start,,,,,,,,
+ep144,2260,0,1760,862,Home alignment,tracking,tracking,,,,,,40,,unresolved
+ep145,1693,0,1129,1129,Home alignment,tracking,tracking,,,,,,23,,reach
+ep146,1651,0,1651,1651,Home alignment,PASS,PASS,STOP,PASS,STOP,,buffered,14,,
+ep147,1636,0,1080,1081,Home alignment,tracking,tracking,,,,,,20,,reach + left inward
+ep148,1538,0,1538,1538,Home alignment,PASS,PASS,PASS,,PASS,,adaptive|reserve,0,,
+ep149,1555,0,475,471,Home alignment,tracking,tracking,,,,,,12,,unresolved
+ep150,2504,0,2504,2504,Home alignment,PASS,PASS,PASS,,PASS,,adaptive|reserve,36,,
+ep151,2464,0,1837,1838,Home alignment,tracking,tracking,,,,,,35,,reach + left inward
+ep152,2303,1834,2303,2303,sequential IK,PASS,PASS,PASS,,PASS,,adaptive|reserve,17,,
+ep153,2412,0,1718,1717,Home alignment,tracking,tracking,,,,,,4,,reach + left inward
+ep154,2302,0,479,483,Home alignment,tracking,tracking,,,,,,1,,unresolved
+ep155,3203,0,1869,1870,Home alignment,tracking,tracking,,,,,,56,,left inward
+ep156,1544,1544,1544,1544,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,37,,
+ep157,1714,1109,1110,1110,sequential IK,tracking,tracking,,,,,,9,,reach
+ep158,1600,1600,1600,1600,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,29,,
+ep159,1673,974,975,974,sequential IK,tracking,tracking,,,,,,22,,reach + left inward
+ep160,1569,0,1569,1569,Home alignment,PASS,PASS,STOP,PASS,PASS,,buffered|reserve,51,,
+ep161,1592,0,966,966,Home alignment,tracking,tracking,,,,,,14,,unresolved
+ep162,2272,0,1811,1810,Home alignment,tracking,tracking,,,,,,26,,reach
+ep163,2468,0,1839,1839,Home alignment,tracking,tracking,,,,,,13,,reach + left inward
+ep164,2301,0,2301,2301,Home alignment,PASS,PASS,PASS,,PASS,,adaptive|reserve,22,,
+ep165,2686,0,1902,1902,Home alignment,tracking,tracking,,,,,,62,,reach + left inward
+ep166,2559,0,2559,2559,Home alignment,PASS,PASS,STOP,PASS,PASS,,buffered|reserve,59,,
+ep167,2781,0,1998,1997,Home alignment,tracking,tracking,,,,,,1,,left inward
+ep168,2638,0,1882,1881,Home alignment,tracking,tracking,,,,,,15,,reach + left inward
+ep169,2342,0,2342,2342,Home alignment,PASS,PASS,PASS,,PASS,,adaptive|reserve,4,,
+ep170,1507,1507,1507,1507,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,37,,
+ep171,1569,0,1026,1027,Home alignment,tracking,tracking,,,,,,0,,reach + left inward
+ep172,1541,0,1541,1541,Home alignment,PASS,PASS,PASS,,PASS,,adaptive|reserve,9,,
+ep173,1614,1008,1009,1007,sequential IK,tracking,tracking,,,,,,1,,reach + left inward
+ep174,1625,1625,1625,1625,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,16,,
+ep175,1733,1083,1084,1080,sequential IK,tracking,tracking,,,,,,23,,reach + left inward
+ep176,2256,0,2256,2256,initial IK,PASS,PASS,PASS,,PASS,,adaptive|reserve,34,,
+ep177,2493,0,1878,1878,Home alignment,tracking,tracking,,,,,,27,,reach + left inward
+ep178,2221,2221,2221,2221,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,13,,
+ep179,2593,0,1882,1883,Home alignment,tracking,tracking,,,,,,14,,reach + left inward
+ep180,2063,379,418,405,sequential IK,tracking,tracking,,,,,,2,,unresolved
+ep181,2284,0,1787,1787,Home alignment,tracking,tracking,,,,,,19,,unresolved
+ep182,2618,0,0,0,initial IK,start,start,,,,,,,both,
+ep183,2786,0,0,0,initial IK,start,start,,,,,,,both,
+ep184,2388,0,0,0,initial IK,start,start,,,,,,,,
+ep185,2469,0,0,0,initial IK,start,start,,,,,,,left,
+ep186,2310,0,0,0,initial IK,start,start,,,,,,,both,
+ep187,2136,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep188,2072,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep189,2225,0,0,0,initial IK,start,start,,,,,,,right,
+ep190,2304,0,0,0,initial IK,start,start,,,,,,,right,
+ep191,2342,0,0,0,initial IK,start,start,,,,,,,,
+ep192,2143,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep193,2331,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep194,2036,0,0,0,initial IK,start,start,,,,,,,,
+ep195,1950,0,0,0,initial IK,start,start,,,,,,,both,
+ep196,2657,0,0,0,initial IK,start,start,,,,,,,right,
+ep197,2008,0,0,0,initial IK,start,start,,,,,,,right,
+ep198,1865,0,0,0,initial IK,start,start,,,,,,,left,
+ep199,2131,0,0,0,initial IK,start,start,,,,,,,right,
+ep200,2114,0,0,0,initial IK,start,start,,,,,,,right,
+ep201,2167,0,0,0,initial IK,start,start,,,,,,,right,
+ep202,1448,0,0,0,initial IK,start,start,,,,,,,both,
+ep203,1374,0,0,0,initial IK,start,start,,,,,,,right,
+ep204,1343,0,0,0,initial IK,start,start,,,,,,,right,
+ep205,1905,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep206,2043,0,0,0,initial IK,start,start,,,,,,,both,
+ep207,2221,0,0,0,initial IK,start,start,,,,,,,left,
+ep208,2052,0,0,0,initial IK,start,start,,,,,,,left,
+ep209,1469,0,0,0,initial IK,start,start,,,,,,,right,
+ep210,1661,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep211,2096,0,0,0,initial IK,start,start,,,,,,,both,
+ep212,1842,0,0,0,initial IK,start,start,,,,,,,,
+ep213,1967,0,0,0,initial IK,start,start,,,,,,,right,
+ep214,2360,0,0,0,initial IK,start,start,,,,,,,,
+ep215,1943,0,0,0,initial IK,start,start,,,,,,,right,
+ep216,2118,0,0,0,initial IK,start,start,,,,,,,both,
+ep217,2213,0,0,0,initial IK,start,start,,,,,,,both,
+ep218,2118,0,0,0,initial IK,start,start,,,,,,,both,
+ep219,2140,0,0,0,initial IK,start,start,,,,,,,both,
+ep220,2052,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep221,1887,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep222,2084,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep223,2663,0,0,0,initial IK,start,start,,,,,,,left,
+ep224,1935,0,0,0,initial IK,start,start,,,,,,,both,
+ep225,1942,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep226,2273,0,0,0,initial IK,start,start,,,,,,,both,
+ep227,2084,0,0,0,initial IK,start,start,,,,,,,left,
+ep228,2003,0,0,0,initial IK,start,start,,,,,,,right,
+ep229,2021,0,0,0,initial IK,start,start,,,,,,,both,
+ep230,2532,0,0,0,initial IK,start,start,,,,,,,both,
+ep231,1984,0,0,0,initial IK,start,start,,,,,,,left,
+ep232,2338,1949,1953,2338,sequential IK,tracking,PASS,,,PASS,PASS,reserve|smooth,26,,
+ep233,2428,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep234,2238,0,0,0,initial IK,start,start,,,,,,,,
+ep235,2061,0,0,0,initial IK,start,start,,,,,,,,
+ep236,2126,0,0,0,initial IK,start,start,,,,,,,,
+ep237,2196,0,0,0,initial IK,start,start,,,,,,,,
+ep238,1585,0,0,0,initial IK,start,start,,,,,,,,
+ep239,2170,0,0,0,initial IK,start,start,,,,,,,,
+ep240,1378,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep241,2131,0,0,0,initial IK,start,start,,,,,,,,
+ep242,2543,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep243,1253,0,0,0,initial IK,start,start,,,,,,,,
+ep244,2495,0,0,0,initial IK,start,start,,,,,,,left,
+ep245,1838,0,0,0,initial IK,start,start,,,,,,,right,
+ep246,2147,0,0,0,initial IK,start,start,,,,,,,right,
+ep247,1229,0,0,0,initial IK,start,start,,,,,,,,
+ep248,2024,0,0,0,initial IK,start,start,,,,,,,,
+ep249,3099,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep250,2802,0,0,0,initial IK,start,start,,,,,,,both,
+ep251,1201,0,0,0,initial IK,start,start,,,,,,,,
+ep252,1889,0,0,0,initial IK,start,start,,,,,,,both,
+ep253,2043,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep254,2145,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep255,1985,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep256,1244,0,0,0,initial IK,start,start,,,,,,,,
+ep257,2072,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep258,2241,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep259,2243,0,0,0,initial IK,start,start,,,,,,,,
+ep260,2182,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep261,2191,0,0,0,initial IK,start,start,,,,,,,,
+ep262,2190,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep263,2224,0,0,0,initial IK,start,start,,,,,,,right,
+ep264,1946,0,0,0,initial IK,start,start,,,,,,,both,
+ep265,1404,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep266,2132,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep267,2172,0,0,0,initial IK,start,start,,,,,,,,
+ep268,2249,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep269,2165,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep270,2520,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep271,1320,0,0,0,initial IK,start,start,,,,,,,right,
+ep272,1381,0,0,0,initial IK,start,start,,,,,,,both,
+ep273,2235,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep274,2171,0,0,0,initial IK,start,start,,,,,,,,
+ep275,1430,0,0,0,initial IK,start,start,,,,,,,left,
+ep276,2099,0,0,0,initial IK,start,start,,,,,,,left,
+ep277,2843,0,0,0,initial IK,start,start,,,,,,,right,
+ep278,2132,0,0,0,initial IK,start,start,,,,,,,right,
+ep279,2152,0,0,0,initial IK,start,start,,,,,,,both,
+ep280,2020,0,0,0,initial IK,start,start,,,,,,,left,
+ep281,2303,0,0,0,initial IK,start,start,,,,,,,joint_only,
+ep282,1506,0,1506,1506,Home alignment,PASS,PASS,PASS,,PASS,,adaptive|reserve,9,,
+ep283,1441,0,1441,1441,Home alignment,PASS,PASS,PASS,,PASS,,adaptive|reserve,19,,
+ep284,1626,0,971,972,Home alignment,tracking,tracking,,,,,,1,,reach + left inward
+ep285,1568,0,1568,1568,Home alignment,PASS,PASS,PASS,,PASS,,adaptive|reserve,2,,
+ep286,1417,0,897,897,Home alignment,tracking,tracking,,,,,,0,,reach + left inward
+ep287,2227,0,2227,2227,Home alignment,PASS,PASS,PASS,,PASS,,adaptive|reserve,1,,
+ep288,2418,0,1842,1842,Home alignment,tracking,tracking,,,,,,54,,reach + left inward
+ep289,2140,2140,2140,2140,PASS,PASS,PASS,PASS,,PASS,,adaptive|reserve,43,,
+ep290,2260,0,0,0,Home alignment,start,start,,,,,,,,
+ep291,1401,0,0,0,initial IK,start,start,,,,,,,,
+ep292,1578,0,1092,1092,Home alignment,tracking,tracking,,,,,,14,,reach + left inward
+ep293,1331,0,1331,1331,Home alignment,PASS,PASS,PASS,,PASS,,adaptive|reserve,17,,
+ep294,1321,0,832,834,Home alignment,tracking,tracking,,,,,,27,,reach + left inward
+ep295,2264,0,2264,2264,Home alignment,PASS,PASS,PASS,,PASS,,adaptive|reserve,43,,
+ep296,2198,0,0,0,Home alignment,start,start,,,,,,,,
+ep297,2006,0,2006,2006,Home alignment,PASS,PASS,STOP,PASS,PASS,,buffered|reserve,23,,
+ep298,2116,0,1575,1575,Home alignment,tracking,tracking,,,,,,10,,reach + left inward
+ep299,2103,0,0,0,Home alignment,start,start,,,,,,,,
+ep300,2354,0,0,0,Home alignment,start,start,,,,,,,,
+ep301,1360,0,0,0,Home alignment,start,start,,,,,,,,
+ep302,1357,0,901,902,Home alignment,tracking,tracking,,,,,,6,,left inward
+ep303,1307,0,1307,1307,Home alignment,PASS,PASS,PASS,,PASS,,adaptive|reserve,16,,
+ep304,1589,0,853,854,Home alignment,tracking,tracking,,,,,,6,,reach + left inward
+ep305,2107,0,2107,2107,Home alignment,PASS,PASS,PASS,,PASS,,adaptive|reserve,2,,
+ep306,2471,1867,1869,1865,sequential IK,tracking,tracking,,,,,,2,,left inward
